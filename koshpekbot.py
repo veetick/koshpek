@@ -23,7 +23,7 @@ load_dotenv()
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 ADMINS = os.getenv("ADMINS")
 MANDATORY_CHANNEL = os.getenv("MANDATORY_CHANNEL")
-DB_PATH = os.getenv("DB_PATH")
+DB_PATH = os.getenv("DB_PATH")  
 
 
 ROCK = "🪨"
