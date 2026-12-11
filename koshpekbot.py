@@ -17,11 +17,13 @@ import os
 import io
 from datetime import datetime
 
+from dotenv import load_dotenv
+load_dotenv()
 
-BOT_TOKEN = "7360304099:AAFsrk3Vo5YnfTZblTQAmfgEKv_pLsQkSY4"
-ADMINS = [5514511954]
-MANDATORY_CHANNEL = "@koshpekbot_news"
-DB_PATH = "db.json"
+BOT_TOKEN = os.getenv("BOT_TOKEN")
+ADMINS = os.getenv("ADMINS")
+MANDATORY_CHANNEL = os.getenv("MANDATORY_CHANNEL")
+DB_PATH = os.getenv("DB_PATH")
 
 
 ROCK = "🪨"
